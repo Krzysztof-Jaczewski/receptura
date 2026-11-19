@@ -13,6 +13,7 @@ import { lanolinEucerinRecipe } from '@/data/recipes/lanolinEucerin';
 import { lanolinEucerinAquaRecipe } from '@/data/recipes/lanolinEucerinAqua';
 import { lanolinVaselineParaffinRecipe } from '@/data/recipes/lanolinVaselineParaffin';
 import { lekobazaAquaRecipe } from '@/data/recipes/lekobazaAqua';
+import { neomycinHydrocortisoneAnaesthesineRecipe } from '@/data/recipes/neomycinHydrocortisoneAnaesthesine';
 import { resorciniGlyceriniRecipe } from '@/data/recipes/resorciniGlycerini';
 import { ungCholesteroliRecipe } from '@/data/recipes/ungCholesteroli';
 import { ungNitrocardiRecipe } from '@/data/recipes/ungNitrocardi';
@@ -41,6 +42,7 @@ export const recipeTemplates = [
     lanolinEucerinRecipe,
     lanolinEucerinAquaRecipe,
     lanolinVaselineParaffinRecipe,
+    neomycinHydrocortisoneAnaesthesineRecipe,
     ureaEucerinRecipe,
     ungNitrocardiRecipe,
     resorciniGlyceriniRecipe,

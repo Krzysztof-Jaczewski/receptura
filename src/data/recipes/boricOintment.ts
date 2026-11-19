@@ -5,7 +5,7 @@ const calculations = [
     'Obliczanie ilości składników:',
     '100g / 4 = 25g',
     '',
-    'Obliczanie ilości składników w 10g 3% Sol. Ac. borici:',
+    'Obliczanie ilości składników w 3% Sol. Ac. borici:',
     'Acidi borici: 25g × 3% = 0.75g',
     'Aquae purificatae: 25g - 0.75g = 24.25g',
 ];
