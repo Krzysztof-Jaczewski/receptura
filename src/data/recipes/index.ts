@@ -1,5 +1,6 @@
 import { acidiBoriciBenzocainiHydrocortisoniRecipe } from '@/data/recipes/acidiBoriciBenzocainiHydrocortisoni';
 import { acidiSalicyliciVaseliniFlaviRecipe } from '@/data/recipes/acidiSalicyliciVaseliniFlavi';
+import { anaesthesineMentholHydrocortisoneRecipe } from '@/data/recipes/anaesthesineMentholHydrocortisone';
 import { boricOintmentRecipe } from '@/data/recipes/boricOintment';
 import { detreomycinSalicylicRecipe } from '@/data/recipes/detreomycinSalicylic';
 import { encortoloniVitAEBoricRecipe } from '@/data/recipes/encortoloniVitAEBoric';
@@ -28,6 +29,7 @@ import { zincOxideLekobazaRecipe } from '@/data/recipes/zincOxideLekobaza';
 export const recipeTemplates = [
     acidiBoriciBenzocainiHydrocortisoniRecipe,
     acidiSalicyliciVaseliniFlaviRecipe,
+    anaesthesineMentholHydrocortisoneRecipe,
     lekobazaAquaRecipe,
     ungCholesteroliRecipe,
     boricOintmentRecipe,
